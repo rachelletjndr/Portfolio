@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FFFDFD;
+    --bg-surface: #FFFFFF;
+    --border-subtle: #F2E6EA;
+    --pink-tint: #FFF1F2;
+    --pink-soft: #FCE7F3;
+    --pink-accent: #E11D48;
+    --pink-berry: #BE185D;
+    --text-primary: #18181B;
+    --text-secondary: #52525B;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFFDFD;
+    color: #18181B;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFDFD;
+    color: #18181B;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #FCE7F3;
+    color: #BE185D;
+  }
+
+  ::-moz-selection {
+    background-color: #FCE7F3;
+    color: #BE185D;
+  }
+}
+
+/* Subtle crisp editorial grid */
+.bg-editorial-grid {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(242, 230, 234, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 230, 234, 0.4) 1px, transparent 1px);
+}
+
+/* Sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFDFD;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F2E6EA;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E11D48;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
